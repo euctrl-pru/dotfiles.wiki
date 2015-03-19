@@ -1,4 +1,6 @@
 Local software to be installed under `C:\opt`
+## PATH configuration ##
+Add `C:\opt\bin` in front of `PATH`
 
 ## Unix-like command line: MSYS ##
 1. Download the [MinGW installer](http://sourceforge.net/projects/mingw/files/Installer/)
@@ -6,21 +8,20 @@ Local software to be installed under `C:\opt`
 1. Define the installation folder as `C:\opt\mingw` (eventually creating the missing folders), press `Continue`
 1. Select (Mark for Installation) the checkbox `msys-base`
 1. Select menu `Installation` → `Apply Changes`
+1. Add `C:\opt\mingw\msys\1.0\bin` to your `PATH`
 
-## git ##
- GIT: git and bash
-  https://msysgit.github.io/
+## jq - command line JSON processor ##
+1. Download (the 64-bit version of) [jq](http://stedolan.github.io/jq/download/)
+1. copy the executable under `C:\opt\bin`
 
+## dot files ##
+Describe how to set them up
 
-## Others under evaluation ##
+## Others under evaluation or To Be Described ##
+* git for Windows: https://msysgit.github.io/
 * [Oracle Instant Client](http://www.oracle.com/technetwork/database/features/instant-client/index-100365.html)
 * [R and R Studio](http://www.rstudio.com/)
 * Python for Data Processing and Scientific Computing, i.e. [Anaconda](https://store.continuum.io/cshop/anaconda/)
-
-## Setup ##
-* [ ] Prepare a (versioned?) zip with all that is needed for easy installation.
-* [ ] Environment variables, `PATH`, ...
-* [ ] dot files, see relevant repo
 
 ## Tips & Tricks ##
 * using `git`/`git gui` you have to remember to set `HTTP_PROXY` and `HTTPS_PROXY` to `https://user:password@pac.eurocontrol.int:9512`
