@@ -11,6 +11,7 @@ On our Windows machine, click on the [`Start`](images/Start.png) and in the Sear
 	Edit environment
 
 You will get something like the following:
+
 ![Find Edit environment varialble](images/LookForEditEnvironmentVariable.png)
 
 Click on `Edit environment variables for your account` and you will be presented with a panel with a list of environment variables for you account (top) and for the system (bottom).
@@ -19,6 +20,7 @@ Click on `Edit environment variables for your account` and you will be presented
 You have only the rights to change the values for the variables in your account.
 
 Find and select the `PATH` environment variable, then click the `Edit` button:
+
 ![Edit PATH environment varialble](images/EditPATH.png)
 
 Now you can add for example `C:\opt\bin;` at the beginning of the value.
