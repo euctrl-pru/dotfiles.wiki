@@ -17,6 +17,14 @@ Add `C:\opt\bin` in front of `PATH`
 ## dot files ##
 Describe how to set them up
 
+## R and R Studio ##
+Follow the instruction from [Swirl](http://swirlstats.com/students.html).
+
+Install R from installer: it will work even without admin rights.
+Please install R Studio from zip file not the installer.
+
+Select `c:\opt` as base installation so that R and R Studio will be in folders like `C:\R\R-3.1.3` and `C:\opt\R\RStudio-0.98.1091`.
+
 ## Others under evaluation or To Be Described ##
 * git for Windows: https://msysgit.github.io/
 * [Oracle Instant Client](http://www.oracle.com/technetwork/database/features/instant-client/index-100365.html)
