@@ -43,11 +43,5 @@ Select `c:\opt` as base installation so that R and R Studio will be in folders l
 
   A better option is to set it up (and remember to update it everytime you password expires) in your `.bash_profile` (make it read/write only by the owner `chmod go-rw ~/.bash_prolile`). If you want to know more about bash setup, read [this][scratch].
 
-A diagram
-
-{{{{{{ blue-modern
-  alice->bob: Test
-  bob->alice: Test response
-}}}}}}
 
 [scratch]: http://www.linuxfromscratch.org/blfs/view/svn/postlfs/profile.html "bash setup"
