@@ -42,9 +42,9 @@ Now install Package Manager
 * Add your proxy credentials to `ProxyHandler()`.
   It will be something like
   
-	```ProxyHandler({"http":"http://id:password@pac.eurocontrol.int:9512"})```
+  `ProxyHandler({"http":"http://id:password@pac.eurocontrol.int:9512"})`
 
-	Of course use your own `id` and `password` ;-)
+  Of course use your own `id` and `password` ;-)
 
 
 ## Oracle SQL Developer ##
