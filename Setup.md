@@ -46,11 +46,12 @@ Now install Package Manager
 
 	Of course use your own `id` and `password` ;-)
 
+
 ## Oracle SQL Developer ##
-1. Download 64bit version / no JRE from http://www.oracle.com/technetwork/developer-tools/sql-developer/downloads/index.html
+1. Download [SQL Developer 64bit version / no JRE from Oracle](http://www.oracle.com/technetwork/developer-tools/sql-developer/downloads/index.html)
 1. Unzip it under `C:\opt`, it will create a folder like `sqldeveloper-4.1.0.19.07`
-1. Now download and install Java 8 SDK from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
-   You typically need admin rights to install it but that is not really needed for us:
+1. Now download and install [Java 8 SDK from Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+   You typically need admin rights to install it but that is not really needed for us thanks to [this blog entry](http://www.davismol.net/2014/08/31/installing-the-jdk-on-a-windows-machine-without-administrator-privileges/):
    a. unzip it under `C:\opt`, it would result in somethng like `C:\opt\jdk-8u45-windows-x64`
    a. download [this .bat script](media/installjdk.bat) and put it in `C:\Users\yourid`
    a. from a MS terminal goto `C:\Users\yourid` execute the batch file
