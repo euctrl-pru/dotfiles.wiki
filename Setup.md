@@ -2,13 +2,18 @@ Local software to be installed under `C:\opt`
 ## PATH configuration ##
 Add `C:\opt\bin` in front of `PATH`
 
-## Unix-like command line: MSYS ##
-1. Download the [MinGW installer](http://sourceforge.net/projects/mingw/files/Installer/)
+## Unix-like command line: MSYS2 ##
+1. Download the [MSYS2 installer](https://msys2.github.io/)
 1. Execute it (double-click → click `Run` → click `Install`)
-1. Define the installation folder as `C:\opt\mingw` (eventually creating the missing folders), press `Continue`
-1. Select (Mark for Installation) the checkbox `msys-base`
-1. Select menu `Installation` → `Apply Changes`
-1. Add `C:\opt\mingw\msys\1.0\bin` to your `PATH`
+1. Define the installation folder as `C:\opt\msys64`, press `Continue`
+   ![Where to install MSYS2](images/msys2_folder_where_to_install.png)
+1. Open an MSYS2 Shell and set your proxy credentials:
+	```bash
+	$ export http_proxy=http://id:password@pac.eurocontrol.int:9512
+	```
+	This will be later saved in your configuration paramenters...
+1. follow the installation instructions as from point 5 in https://msys2.github.io/
+1. Install other essential tools (**NOTE**: `git` is already installed)
 
 ## jq - command line JSON processor ##
 1. Download (the 64-bit version of) [jq](http://stedolan.github.io/jq/download/)
@@ -25,10 +30,40 @@ Please install R Studio from zip file not the installer.
 
 Select `c:\opt` as base installation so that R and R Studio will be in folders like `C:\R\R-3.1.3` and `C:\opt\R\RStudio-0.98.1091`.
 
+## Sublime 3 ##
+Download and unzip Sublime 3 portable version from http://www.sublimetext.com/3.
+
+Put it under `c:\opt\Sublime Text 3`
+
+Now install Package Manager
+
+* Copy the code from https://packagecontrol.io/installation
+* Paste it in the console
+* Add your proxy credentials to `ProxyHandler()`.
+  It will be something like
+  
+	```ProxyHandler({"http":"http://id:password@pac.eurocontrol.int:9512"})```
+
+	Of course use your own `id` and `password` ;-)
+
+## Oracle SQL Developer ##
+1. Download 64bit version / no JRE from http://www.oracle.com/technetwork/developer-tools/sql-developer/downloads/index.html
+1. Unzip it under `C:\opt`, it will create a folder like `sqldeveloper-4.1.0.19.07`
+1. Now download and install Java 8 SDK from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+   You typically need admin rights to install it but that is not really needed for us:
+   a. unzip it under `C:\opt`, it would result in somethng like `C:\opt\jdk-8u45-windows-x64`
+   a. download [this .bat script](media/installjdk.bat) and put it in `C:\Users\yourid`
+   a. from a MS terminal goto `C:\Users\yourid` execute the batch file
+   a. when asked provide the path where the JDK has been extracted, i.e. `C:\opt\jdk-8u45-windows-x64`
+1. Open a folder to `C:\opt\sqldeveloper-4.1.0.19.07` and open `sqldeveloper`
+1. You will be asked to enter the full pathname for the JDK, please enter it.
+   (This will be saved in `/c/Users/spi/AppData/Roaming/sqldeveloper/4.1.0/product.conf`, see the `SetJavaHome` line. You can edit it if you made a mistake.)
+
+
+
+
+
 ## Others under evaluation or To Be Described ##
-* git for Windows: https://msysgit.github.io/
-* [Oracle Instant Client](http://www.oracle.com/technetwork/database/features/instant-client/index-100365.html)
-* [R and R Studio](http://www.rstudio.com/)
 * Python for Data Processing and Scientific Computing, i.e. [Anaconda](https://store.continuum.io/cshop/anaconda/)
 
 ## Tips & Tricks ##
