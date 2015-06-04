@@ -8,6 +8,7 @@ Add `C:\opt\bin` in front of `PATH`
 1. Define the installation folder as `C:\opt\msys64`, press `Continue`
    ![Where to install MSYS2](images/msys2_folder_where_to_install.png)
 1. Open an MSYS2 Shell and set your proxy credentials:
+
 	```bash
 	$ export http_proxy=http://id:password@pac.eurocontrol.int:9512
 	```
