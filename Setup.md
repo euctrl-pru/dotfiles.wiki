@@ -13,7 +13,7 @@ Add `C:\opt\bin` in front of `PATH`
 	$ export http_proxy=http://id:password@pac.eurocontrol.int:9512
 	```
 	This will be later saved in your configuration paramenters...
-1. follow the installation instructions as from point 5 in https://msys2.github.io/
+1. follow the installation instructions as from point 5 in https://msys2.github.io/ (set again your proxy credentials every time you close the MSYS2 terminal...in fact you should save it in your shell settings...see some relevant wiki entry)
 1. Install other essential tools (**NOTE**: `git` is already installed)
 
 ## jq - command line JSON processor ##
