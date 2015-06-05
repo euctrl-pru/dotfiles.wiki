@@ -12,7 +12,7 @@ Follow the instructions from [Julian Thilo](http://jekyll-windows.juthilo.com/) 
 1. From a `PowerShell` or `cmd` terminal install `jekyll` and `bundler`:
 
    ```shell
-   ~> gem gem install jekyll
+   ~> gem install jekyll
    ~> gem install bundler
    ```
 1. Install [Git for Windows](https://msysgit.github.io/) preferably under `C:\opt`
