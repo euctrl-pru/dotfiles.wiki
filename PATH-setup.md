@@ -15,6 +15,7 @@ You will get something like the following:
 ![Find Edit environment varialble](images/LookForEditEnvironmentVariable.png)
 
 Click on `Edit environment variables for your account` and you will be presented with a panel with a list of environment variables for you account (top) and for the system (bottom).
+
 ![Environment varialble](images/PATH.png)
 
 You have only the rights to change the values for the variables in your account.
