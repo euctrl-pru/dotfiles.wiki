@@ -9,9 +9,10 @@ For the generation of the PRU web site we need
 Follow the instructions from [Julian Thilo](http://jekyll-windows.juthilo.com/) for installing
 
 1. [Ruby](http://jekyll-windows.juthilo.com/1-ruby-and-devkit/) but please use Ruby `v2.1.6` and the relevant DevKit for Ruby 2.0 64 bits (please, put your Ruby in `C:\opt\`)
-1. From a `PowerShell` or `cmd` terminal install `bundler`:
+1. From a `PowerShell` or `cmd` terminal install `jekyll` and `bundler`:
 
    ```shell
+   ~> gem gem install jekyll
    ~> gem install bundler
    ```
 1. Install [Git for Windows](https://msysgit.github.io/) preferably under `C:\opt`
