@@ -29,7 +29,7 @@ Follow the instruction from [Swirl](http://swirlstats.com/students.html).
 Install R from installer: it will work even without admin rights.
 Please install R Studio from zip file not the installer.
 
-Select `c:\opt` as base installation so that R and R Studio will be in folders like `C:\R\R-3.1.3` and `C:\opt\R\RStudio-0.98.1091`.
+Select `c:\opt` as base installation so that R and R Studio will be in folders like `C:\opt\R\R-3.1.3` and `C:\opt\R\RStudio-0.98.1091`.
 
 ## Sublime 3 ##
 Download and unzip Sublime 3 portable version from http://www.sublimetext.com/3.
