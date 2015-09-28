@@ -92,8 +92,8 @@ Now install Package Manager
   In a `bash` (under `cygwin`) session this can be done *temporarily* as
 
   ```bash
-  $ export HTTP_PROXY=https://user:password@pac.eurocontrol.int:9512
-  $ export HTTPS_PROXY=https://user:password@pac.eurocontrol.int:9512
+  $ export HTTP_PROXY=http://user:password@pac.eurocontrol.int:9512
+  $ export HTTPS_PROXY=http://user:password@pac.eurocontrol.int:9512
   ```
 
   A better option is to set it up (and remember to update it everytime you password expires) in your `.bash_profile` (make it read/write only by the owner `chmod go-rw ~/.bash_prolile`). If you want to know more about bash setup, read [this][scratch].
