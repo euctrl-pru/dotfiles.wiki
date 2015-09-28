@@ -5,7 +5,7 @@ On you Windows PC, set you proxy environment variables, `http_proxy` and `https_
 1. set each of the `http_proxy` and `https_proxy` variables value to
 
    ```txt
-     https://user:password@pac.eurocontrol.int:9512
+     http://user:password@pac.eurocontrol.int:9512
    ```
 
    of course use as `id` you PC account id (without the Domain [i.e. `SKY`]), and as `password` you PC account password
