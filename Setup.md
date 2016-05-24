@@ -67,16 +67,16 @@ Now install Package Manager
 
 
 ## Oracle SQL Developer ##
-1. Download [SQL Developer 64bit version / no JRE from Oracle](http://www.oracle.com/technetwork/developer-tools/sql-developer/downloads/index.html)
+1. Download [SQL Developer 64bit version / no JRE from Oracle](http://www.oracle.com/technetwork/developer-tools/sql-developer/downloads/index.html) (make sure the version is NO JRE)
 1. Unzip it under `C:\opt`, it will create a folder like `sqldeveloper-4.1.0.19.07`
 1. Now download and install [Java 8 SDK from Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
-   You typically need admin rights to install it but that is not really needed for us thanks to [this blog entry](http://www.davismol.net/2014/08/31/installing-the-jdk-on-a-windows-machine-without-administrator-privileges/):
-   a. unzip it under `C:\opt`, it would result in somethng like `C:\opt\jdk-8u45-windows-x64`
-   a. download [this .bat script](media/installjdk.bat) and put it in `C:\Users\yourid`
-   a. from a MS terminal goto `C:\Users\yourid` execute the batch file
-   a. when asked provide the path where the JDK has been extracted, i.e. `C:\opt\jdk-8u45-windows-x64`
+   You typically need admin rights to install it but that is not really needed for us. You just need to follow the steps below which are based on [this blog entry](http://www.davismol.net/2014/08/31/installing-the-jdk-on-a-windows-machine-without-administrator-privileges/):
+   * Download the file but don't execute it. Open it with '7zip' and extract the contents to `C:\opt\jdk`. It might be that the last version of jdk on the link above will not allow you to unzip the file.  Try a previous one. If it doesn't work, try again an older one. 
+   * download [this .bat script](media/installjdk.bat) and put it in `C:\Users\yourid`
+   * from a MS terminal (start and type 'cmd') goto `C:\Users\yourid` execute the batch file
+   * when asked provide the path where the JDK has been extracted, i.e. `C:\opt\jdk`
 1. Open a folder to `C:\opt\sqldeveloper-4.1.0.19.07` and open `sqldeveloper`
-1. You will be asked to enter the full pathname for the JDK, please enter it.
+1. You might be asked to enter the full pathname for the JDK, please enter it.
    (This will be saved in `/c/Users/spi/AppData/Roaming/sqldeveloper/4.1.0/product.conf`, see the `SetJavaHome` line. You can edit it if you made a mistake.)
 
 
